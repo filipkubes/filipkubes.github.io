@@ -1,13 +1,191 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8">
-  <title>Investiční poradce – Ema</title>
-  <meta name="description" content="Stránka pro ověření vlastnictví domény GitHub Pages pro interní AI asistenta.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investiční asistent Ema</title>
+  <meta name="description" content="Jednoduchá ověřovací stránka k AI investičnímu asistentovi Ema." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --accent: #f97316;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1f2937 0%, #0f172a 45%, #020617 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 1.25rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(249, 115, 22, 0.12);
+      color: var(--accent);
+      padding: 0.3rem 0.7rem;
+      border-radius: 9999px;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 0.3rem;
+    }
+    p.lead {
+      max-width: 48rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto 3.5rem;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.5rem;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(148, 163, 184, 0.08);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.3rem 1.4rem;
+      backdrop-filter: blur(8px);
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+    }
+    h3 {
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+    ul {
+      padding-left: 1.1rem;
+      margin-top: 0.4rem;
+    }
+    li {
+      margin-bottom: 0.35rem;
+    }
+    .highlight {
+      background: rgba(15, 118, 110, 0.1);
+      border: 1px solid rgba(45, 212, 191, 0.25);
+      border-radius: 0.9rem;
+      padding: 0.8rem 0.9rem;
+      margin-top: 0.8rem;
+      font-size: 0.85rem;
+    }
+    .data-block {
+      background: rgba(15, 23, 42, 0.25);
+      border: 1px solid rgba(148, 163, 184, 0.05);
+      border-radius: 0.8rem;
+      padding: 0.75rem 0.9rem 0.55rem;
+      margin-bottom: 0.65rem;
+    }
+    .label {
+      display: inline-block;
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+    footer {
+      max-width: 960px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1.5rem;
+      color: #64748b;
+      font-size: 0.8rem;
+    }
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 870px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>Investiční asistent Ema</h1>
-  <p>Toto je jednoduchá ověřovací stránka k internímu AI poradci pro investice.</p>
-  <p>Vlastník: <strong>Filip Kubeš</strong></p>
+  <header>
+    <div class="badge">Interní testovací verze</div>
+    <h1>Investiční asistent Ema</h1>
+    <p class="lead">
+      Toto je jednoduchá informační stránka k AI poradci pro investice. Slouží ke zkoušení chování asistenta a k ověření, že
+      dotazy i kontaktní údaje jsou zpracovány transparentně.
+    </p>
+  </header>
+
+  <main>
+    <!-- LEVÁ STRANA -->
+    <section class="card">
+      <h2>Co Ema dělá</h2>
+      <p>
+        Ema pomáhá klientům spočítat, kolik mají investovat, aby dosáhli svého cíle (důchod, studia dětí, jednorázový nákup,
+        dlouhodobé investování). Na konci může připravit podklady pro Martina Vlacha.
+      </p>
+      <h3>Jak probíhá komunikace</h3>
+      <ul>
+        <li>zeptá se na cíl a časový horizont;</li>
+        <li>zkontroluje, jestli dává zadané zhodnocení smysl;</li>
+        <li>spočítá potřebné měsíční / jednorázové vklady;</li>
+        <li>nabídne předání kontaktu poradci.</li>
+      </ul>
+      <div class="highlight">
+        Tato verze asistenta je určena pro testování. Výsledky berte jako orientační – finální doporučení vždy dělá poradce.
+      </div>
+    </section>
+
+    <!-- PRAVÁ STRANA -->
+    <section class="card">
+      <h2>Zpracování údajů</h2>
+      <div class="data-block">
+        <div class="label">1. Běžná konverzace</div>
+        <p>
+          Dotazy, odpovědi a výpočty jdou přes službu AI (OpenAI / GPT) za účelem vygenerování odpovědi. Obsah chatu slouží jen
+          ke zlepšení reakce asistenta.
+        </p>
+      </div>
+      <div class="data-block">
+        <div class="label">2. Kontaktní údaje pro Martina Vlacha</div>
+        <p>
+          Pokud v chatu napíšete, že chcete kontaktovat poradce, asistent si vyžádá: jméno a e-mail nebo telefon. Tyto údaje
+          se předají pouze Martinovi Vlachovi za účelem domluvení schůzky.
+        </p>
+      </div>
+      <div class="data-block">
+        <div class="label">3. Co se neposílá dál</div>
+        <p>
+          Údaje se nepublikují, neukládají se na tuto webovou stránku a nepředávají se třetím stranám pro marketing.
+        </p>
+      </div>
+      <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--muted);">
+        Provozovatel asistenta: <strong>Filip Kubeš</strong> (testovací provoz).
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Máte-li k fungování asistenta dotaz, napište vlastníka. Tato stránka slouží pouze jako identifikace a popis AI nástroje,
+      aby bylo možné publikovat model.
+    </p>
+  </footer>
 </body>
 </html>
